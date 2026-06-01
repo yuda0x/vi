@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpenSea WL Sandbox</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>OpenSea WL — Sandbox</h1>
+
+    <div class="card">
+      <h3>Wallet</h3>
+      <textarea id="wallets" rows="4" placeholder="Paste wallets here"></textarea>
+    </div>
+
+    <div class="card">
+      <h3>Gas Settings</h3>
+      <input type="number" id="gasLimit" value="250000" />
+      <input type="number" id="maxFee" value="5" />
+    </div>
+
+    <div class="card">
+      <button id="mintBtn">Mint</button>
+      <button id="fetchGasBtn">Fetch Gas</button>
+    </div>
+
+    <div class="card">
+      <h3>Log</h3>
+      <div id="log"></div>
+    </div>
+  </div>
+
+  <script src="js/shared.js"></script>
+  <script src="js/modules/opensea.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/nonce-grab.js"></script>
+</body>
+</html>
